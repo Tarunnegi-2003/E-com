@@ -1,0 +1,33 @@
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Oswald:wght@600&family=Poppins:wght@600&family=Raleway:wght@600&display=swap');
+
+/* ===== BASE TITLE ===== */
+.category-title {
+  font-size: 22px;
+  padding: 14px 0;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 1.5px;
+}
+
+/* ===== INDIVIDUAL FONTS ===== */
+.category-title.jeans {
+  font-family: 'Oswald', sans-serif;
+}
+
+.category-title.shirts {
+  font-family: 'Poppins', sans-serif;
+}
+
+.category-title.hoodies {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.category-title.shoes {
+  font-family: 'Raleway', sans-serif;
+}
+
+.category-title.bags {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 2px;
+}
